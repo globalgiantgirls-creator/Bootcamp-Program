@@ -1,0 +1,1 @@
+The Girls Online Leadership Program is a transformational mentorship bootcamp designed to equip girls with the confidence, leadership skills, emotional intelligence, and life values they need to thrive in today's world.
